@@ -1,13 +1,12 @@
 package com.bazaar.project.service;
 
-import com.bazaar.project.model.Category;
-
-import java.util.List;
+import com.bazaar.project.payload.CategoryDTO;
+import com.bazaar.project.payload.CategoryResponse;
 
 public interface CategoryService {
 
-    List<Category> getAllCategories();
-    void createCategory(Category category);
-    String deleteCategory(Long categoryId);
-    Category updateCategory(Category category, Long categoryId);
+    CategoryResponse getAllCategories();
+    CategoryDTO createCategory(CategoryDTO category);
+    CategoryDTO deleteCategory(Long categoryId);
+    CategoryDTO updateCategory(CategoryDTO categoryDTO, Long categoryId);
 }
